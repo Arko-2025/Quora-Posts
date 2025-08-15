@@ -1,0 +1,78 @@
+
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f8f9fa;
+      margin: 20px;
+      color: #333;
+    }
+
+    h1 {
+      text-align: center;
+      color: maroon;
+      margin-bottom: 30px;
+    }
+
+    .post {
+      background-color: white;
+      border: 1px solid #ddd;
+      border-radius: 6px;
+      padding: 15px 20px;
+      margin-bottom: 20px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+
+    .post h3.user {
+      margin: 0;
+      color: #2980b9;
+      font-weight: bold;
+    }
+
+    .post h4.content {
+      margin-top: 8px;
+      margin-bottom: 15px;
+      color: #444;
+      font-size: 1.1em;
+    }
+
+    a {
+      text-decoration: none;
+      color: #3498db;
+      margin-right: 15px;
+      font-weight: 500;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    form button {
+      background-color: rgb(88, 33, 33);
+      border: none;
+      color: white;
+      padding: 7px 14px;
+      border-radius: 4px;
+      cursor: pointer;
+      font-size: 0.9em;
+      transition: background-color 0.3s ease;
+    }
+
+    form button:hover {
+      background-color: #c0392b;
+    }
+
+    /* Create New post link style */
+    form.new {
+      display: inline-block;
+      margin-top: 40px;
+      
+      
+      padding: 10px 18px;
+      background-color: #4d8163;
+      color: white;
+      border-radius: 8px;
+      font-weight: 600;
+    }
+
+    form.new:hover {
+      background-color: #2f4e3c;
+    }
